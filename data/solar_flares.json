@@ -1,81 +1,6 @@
 {
-  "updated": "2026-12-03T06:38:20.435253+00:00",
+  "updated": "2026-12-04T07:37:36.325370+00:00",
   "flares": [
-    {
-      "flrID": "2026-11-26T04:58:00-FLR-001",
-      "catalog": "M2M_CATALOG",
-      "instruments": [
-        {
-          "displayName": "GOES-P: EXIS 1.0-8.0"
-        }
-      ],
-      "beginTime": "2026-11-26T04:58Z",
-      "peakTime": "2026-11-26T05:07Z",
-      "endTime": "2026-11-26T05:10Z",
-      "classType": "B6.4",
-      "sourceLocation": "S12E90",
-      "activeRegionNum": 14584,
-      "note": "Active Region 14584 was numbered on 2026-11-27.",
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/49783/-1",
-      "linkedEvents": [
-        {
-          "activityID": "2026-11-26T05:48:00-CME-001"
-        }
-      ],
-      "sentNotifications": null,
-      "submissionTime": "2026-11-27T18:21Z",
-      "versionId": 2
-    },
-    {
-      "flrID": "2026-11-26T07:35:00-FLR-001",
-      "catalog": "M2M_CATALOG",
-      "instruments": [
-        {
-          "displayName": "GOES-P: EXIS 1.0-8.0"
-        }
-      ],
-      "beginTime": "2026-11-26T07:35Z",
-      "peakTime": "2026-11-26T07:39Z",
-      "endTime": "2026-11-26T07:41Z",
-      "classType": "B2.5",
-      "sourceLocation": "S12E90",
-      "activeRegionNum": 14584,
-      "note": "Active Region 14584 was numbered on 2026-11-27.",
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/49798/-1",
-      "linkedEvents": [
-        {
-          "activityID": "2026-11-26T08:24:00-CME-001"
-        }
-      ],
-      "sentNotifications": null,
-      "submissionTime": "2026-11-27T18:22Z",
-      "versionId": 2
-    },
-    {
-      "flrID": "2026-11-26T09:54:00-FLR-001",
-      "catalog": "M2M_CATALOG",
-      "instruments": [
-        {
-          "displayName": "GOES-P: EXIS 1.0-8.0"
-        }
-      ],
-      "beginTime": "2026-11-26T09:54Z",
-      "peakTime": "2026-11-26T10:02Z",
-      "endTime": "2026-11-26T10:04Z",
-      "classType": "B2.7",
-      "sourceLocation": "S12E90",
-      "activeRegionNum": 14584,
-      "note": "Active Region 14584 was numbered on 2026-11-27.",
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/49790/-1",
-      "linkedEvents": [
-        {
-          "activityID": "2026-11-26T10:36:00-CME-001"
-        }
-      ],
-      "sentNotifications": null,
-      "submissionTime": "2026-11-27T18:22Z",
-      "versionId": 2
-    },
     {
       "flrID": "2026-11-27T14:02:00-FLR-001",
       "catalog": "M2M_CATALOG",
@@ -139,13 +64,34 @@
       "endTime": "2026-12-02T15:12Z",
       "classType": "M1.1",
       "sourceLocation": "S11E87",
-      "activeRegionNum": 14587,
+      "activeRegionNum": 14588,
       "note": "",
       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/49897/-1",
       "linkedEvents": null,
       "sentNotifications": null,
-      "submissionTime": "2026-12-02T15:26Z",
-      "versionId": 1
+      "submissionTime": "2026-12-03T12:47Z",
+      "versionId": 2
+    },
+    {
+      "flrID": "2026-12-03T05:03:00-FLR-001",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        {
+          "displayName": "GOES-P: EXIS 1.0-8.0"
+        }
+      ],
+      "beginTime": "2026-12-03T05:03Z",
+      "peakTime": "2026-12-03T05:20Z",
+      "endTime": "2026-12-03T05:28Z",
+      "classType": "M1.0",
+      "sourceLocation": "S10E90",
+      "activeRegionNum": 14588,
+      "note": "Concurrent flaring from nearby AR 14587 (S04E72), but clearly visually associated to the unnumbered region rotating on the SE limb in SDO AIA 131 (S10E90).",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/49901/-1",
+      "linkedEvents": null,
+      "sentNotifications": null,
+      "submissionTime": "2026-12-03T12:48Z",
+      "versionId": 2
     }
   ]
 }
