@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-10T13:44:01.005479+00:00",
+  "updated": "2026-12-11T08:59:47.100857+00:00",
   "flares": [
-    {
-      "flrID": "2026-12-03T05:03:00-FLR-001",
-      "catalog": "M2M_CATALOG",
-      "instruments": [
-        {
-          "displayName": "GOES-P: EXIS 1.0-8.0"
-        }
-      ],
-      "beginTime": "2026-12-03T05:03Z",
-      "peakTime": "2026-12-03T05:20Z",
-      "endTime": "2026-12-03T05:28Z",
-      "classType": "M1.0",
-      "sourceLocation": "S10E90",
-      "activeRegionNum": 14588,
-      "note": "Concurrent flaring from nearby AR 14587 (S04E72), but clearly visually associated to the unnumbered region rotating on the SE limb in SDO AIA 131 (S10E90).",
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/49901/-1",
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "submissionTime": "2026-12-03T12:48Z",
-      "versionId": 2
-    },
     {
       "flrID": "2026-12-05T22:26:00-FLR-001",
       "catalog": "M2M_CATALOG",
