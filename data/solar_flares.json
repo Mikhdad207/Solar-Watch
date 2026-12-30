@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:51:50.327472+00:00",
+  "updated": "2026-12-30T23:24:12.203747+00:00",
   "flares": [
     {
       "flrID": "2026-12-29T05:07:00-FLR-001",
@@ -24,6 +24,73 @@
       ],
       "sentNotifications": null,
       "submissionTime": "2026-12-29T12:52Z",
+      "versionId": 1
+    },
+    {
+      "flrID": "2026-12-30T02:09:00-FLR-001",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        {
+          "displayName": "GOES-P: EXIS 1.0-8.0"
+        }
+      ],
+      "beginTime": "2026-12-30T02:09Z",
+      "peakTime": "2026-12-30T02:17Z",
+      "endTime": "2026-12-30T02:19Z",
+      "classType": "C3.7",
+      "sourceLocation": "N08E28",
+      "activeRegionNum": 14600,
+      "note": "",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/50259/-1",
+      "linkedEvents": [
+        {
+          "activityID": "2026-12-30T03:00:00-CME-001"
+        }
+      ],
+      "sentNotifications": null,
+      "submissionTime": "2026-12-30T13:43Z",
+      "versionId": 1
+    },
+    {
+      "flrID": "2026-12-30T12:59:00-FLR-001",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        {
+          "displayName": "GOES-P: EXIS 1.0-8.0"
+        }
+      ],
+      "beginTime": "2026-12-30T12:59Z",
+      "peakTime": "2026-12-30T13:10Z",
+      "endTime": "2026-12-30T13:17Z",
+      "classType": "C3.8",
+      "sourceLocation": "N18E45",
+      "activeRegionNum": 14602,
+      "note": "",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/50269/-1",
+      "linkedEvents": null,
+      "sentNotifications": null,
+      "submissionTime": "2026-12-30T17:01Z",
+      "versionId": 1
+    },
+    {
+      "flrID": "2026-12-30T20:49:00-FLR-001",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        {
+          "displayName": "GOES-P: EXIS 1.0-8.0"
+        }
+      ],
+      "beginTime": "2026-12-30T20:49Z",
+      "peakTime": "2026-12-30T21:03Z",
+      "endTime": "2026-12-30T21:09Z",
+      "classType": "C8.8",
+      "sourceLocation": "N08E20",
+      "activeRegionNum": 14600,
+      "note": "",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/50284/-1",
+      "linkedEvents": null,
+      "sentNotifications": null,
+      "submissionTime": "2026-12-30T22:38Z",
       "versionId": 1
     }
   ]
