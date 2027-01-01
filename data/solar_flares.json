@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:45:15.700159+00:00",
+  "updated": "2027-01-01T23:23:10.732102+00:00",
   "flares": [
     {
       "flrID": "2026-12-29T05:07:00-FLR-001",
@@ -120,6 +120,31 @@
       ],
       "sentNotifications": null,
       "submissionTime": "2027-01-01T03:40Z",
+      "versionId": 1
+    },
+    {
+      "flrID": "2027-01-01T07:55:00-FLR-001",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        {
+          "displayName": "GOES-P: EXIS 1.0-8.0"
+        }
+      ],
+      "beginTime": "2027-01-01T07:55Z",
+      "peakTime": "2027-01-01T08:11Z",
+      "endTime": "2027-01-01T08:18Z",
+      "classType": "C2.6",
+      "sourceLocation": "N08E01",
+      "activeRegionNum": 14600,
+      "note": "Simultaneous flaring is also observed from Active Region 14605 around N10E85.",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/50301/-1",
+      "linkedEvents": [
+        {
+          "activityID": "2027-01-01T09:36:00-CME-001"
+        }
+      ],
+      "sentNotifications": null,
+      "submissionTime": "2027-01-01T19:25Z",
       "versionId": 1
     }
   ]
