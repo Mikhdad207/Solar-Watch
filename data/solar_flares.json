@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:55:44.086423+00:00",
+  "updated": "2027-01-01T14:45:15.700159+00:00",
   "flares": [
     {
       "flrID": "2026-12-29T05:07:00-FLR-001",
@@ -113,7 +113,11 @@
       "activeRegionNum": 14602,
       "note": "",
       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/50293/-1",
-      "linkedEvents": null,
+      "linkedEvents": [
+        {
+          "activityID": "2027-01-01T00:36:00-CME-001"
+        }
+      ],
       "sentNotifications": null,
       "submissionTime": "2027-01-01T03:40Z",
       "versionId": 1
