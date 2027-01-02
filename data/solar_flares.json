@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:23:10.732102+00:00",
+  "updated": "2027-01-02T05:25:43.340936+00:00",
   "flares": [
     {
       "flrID": "2026-12-29T05:07:00-FLR-001",
@@ -145,6 +145,31 @@
       ],
       "sentNotifications": null,
       "submissionTime": "2027-01-01T19:25Z",
+      "versionId": 1
+    },
+    {
+      "flrID": "2027-01-01T23:19:00-FLR-001",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        {
+          "displayName": "GOES-P: EXIS 1.0-8.0"
+        }
+      ],
+      "beginTime": "2027-01-01T23:19Z",
+      "peakTime": "2027-01-01T23:30Z",
+      "endTime": "2027-01-01T23:35Z",
+      "classType": "C8.5",
+      "sourceLocation": "N17E12",
+      "activeRegionNum": 14602,
+      "note": "",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/50309/-1",
+      "linkedEvents": [
+        {
+          "activityID": "2027-01-02T00:24:00-CME-001"
+        }
+      ],
+      "sentNotifications": null,
+      "submissionTime": "2027-01-02T01:01Z",
       "versionId": 1
     }
   ]
